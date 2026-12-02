@@ -1,0 +1,20 @@
+# What yaml tells justai expert about itself.
+#
+# No `persona:` line: this repo is a Flownet node, not a persona.
+# No `dataset:` line: fnetai/expert-sync defaults to `flownet`, the dataset the key is scoped to.
+
+sources:
+  # The whole node is one file, src/index.js. It is declared so that a question about how an
+  # expression is implemented can be answered from the code as well as from the documents.
+  - dir: src
+    patterns: ["*.js"]
+
+# NOT declared:
+#   readme.md        a general introduction. It names s::, g:: and t:: and stops there. The documents
+#                    in .justai/expert/ cover the same ground with measured output, and two texts
+#                    that answer the same question compete for the same search.
+#   fnet/how-to.md   the developer guide. Two of its local getter examples do not resolve in 0.1.52:
+#                    `g::../city` written two levels deep, and `g::/city`. Until the guide is
+#                    revised, the documents here are the ones measured against the code.
+#   tests/           about seventy small input files for the node's own test commands.
+#   cli/, fnet/      the test harness, the input schema and the publish target.
