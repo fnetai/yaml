@@ -14,6 +14,7 @@ summary: |
   project can reuse the input schema of another node by name and version.
 
 queries:
+  # Questions
   - "How do I reuse the input schema of another Flownet node?"
   - "How do I load a YAML file from an npm package with g::npm:?"
   - "How do I load YAML from a URL in fnode.yml?"
@@ -21,7 +22,21 @@ queries:
   - "Where does g::npm: fetch from?"
   - "What happens when a g::npm: or g::https:// source cannot be fetched?"
   - "Can I read package.json of an npm package from YAML?"
+
+  # Noun/keyword phrases
   - "g::npm:@fnet/config@0.2.33/fnet/input.yaml"
+  - "g::npm:"
+  - "g::https://"
+  - "unpkg"
+  - "Shared configuration"
+
+  # Imperative/task forms
+  - "Reuse the input schema of another node"
+  - "Load YAML from an npm package"
+  - "Share configuration between projects"
+
+  # Symptoms
+  - "My g::npm: value stays in the output as text"
 ---
 
 # Reuse YAML from an npm package or a URL

@@ -13,14 +13,26 @@ summary: |
   expected. `fnet yml` is the same command.
 
 queries:
+  # Questions
   - "How do I see what fnode.yml looks like after processing?"
   - "How do I debug tags in a Flownet project file?"
   - "How do I check what a g:: getter resolved to?"
   - "How do I render a YAML file with @fnet/yaml from the command line?"
   - "What does fnode yml do?"
-  - "fnet yml --input --tag --output"
   - "My t::dev:: key is not applied, how do I check?"
   - "How do I write the processed project file to another file?"
+
+  # Noun/keyword phrases
+  - "fnet yml --input --tag --output"
+  - "fnode yml"
+  - "fnet yml"
+  - "fnode yml -i fnode.yml -t dev"
+  - "Processed project file"
+
+  # Imperative/task forms
+  - "Print the project file the way the CLI reads it"
+  - "Debug tags in a project file"
+  - "Check what a getter resolved to"
 ---
 
 # See the processed file with `fnode yml`

@@ -12,6 +12,7 @@ summary: |
   source above the place that reads it.
 
 queries:
+  # Questions
   - "How do I reuse a value from the same YAML file?"
   - "How do I reference another key in fnode.yml?"
   - "Is a g:: path relative to the current object or to the root?"
@@ -19,7 +20,21 @@ queries:
   - "Why does g::../city not resolve?"
   - "Does g::/city work?"
   - "Why does my g:: reference return the text of another getter?"
-  - "avoid repeating a value in a Flownet project file"
+
+  # Noun/keyword phrases
+  - "g:: local getter"
+  - "g::name"
+  - "g::./ and g::../"
+  - "Local reference"
+
+  # Imperative/task forms
+  - "Avoid repeating a value in a Flownet project file"
+  - "Reuse a value from the same file"
+  - "Reference another key in the project file"
+
+  # Symptoms
+  - "My g:: reference stays in the output as text"
+  - "g::/city is left as text"
 ---
 
 # Read a value from the same file

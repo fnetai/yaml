@@ -13,6 +13,7 @@ summary: |
   calls it without an import, and the builder adds the dependency.
 
 queries:
+  # Questions
   - "How do I call @fnet/yaml from JavaScript?"
   - "What arguments does @fnet/yaml take?"
   - "What does @fnet/yaml return?"
@@ -20,8 +21,25 @@ queries:
   - "How do I load a YAML file in a Flownet flow step?"
   - "What does the yaml step do in a flow?"
   - "How do I give my own tool a config file with tags and includes?"
-  - "fnetYaml({ file, tags })"
   - "Relative path of a yaml step in a flow, relative to what?"
+
+  # Noun/keyword phrases
+  - "fnetYaml({ file, tags })"
+  - "@fnet/yaml API"
+  - "yaml step"
+  - "yaml: flow step"
+  - "content, file, tags, cwd"
+  - "raw, content, parsed"
+  - "Node that reads YAML with includes and tags"
+
+  # Imperative/task forms
+  - "Parse YAML with tags in my own code"
+  - "Load a YAML file inside a flow"
+  - "Give a tool a config file that supports tags and includes"
+
+  # Symptoms
+  - "My flow step cannot find the YAML file next to fnet.yml"
+  - "File settings.yaml does not exist."
 ---
 
 # Call `@fnet/yaml` from code or from a flow step

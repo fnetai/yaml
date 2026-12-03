@@ -14,12 +14,22 @@ summary: |
   line below names one document and the question it answers.
 
 queries:
+  # Questions
   - "What is the fnetai/yaml repo?"
   - "Where is the documentation of @fnet/yaml?"
   - "Which documents explain the syntax of a Flownet project file?"
-  - "Index of @fnet/yaml documents"
   - "What should I read before writing fnode.yml?"
   - "Which version of @fnet/yaml do these documents describe?"
+
+  # Noun/keyword phrases
+  - "Index of @fnet/yaml documents"
+  - "@fnet/yaml"
+  - "fnetai/yaml documents"
+  - "Project file syntax documents"
+
+  # Imperative/task forms
+  - "Find the document for a project file expression"
+  - "Start learning the project file syntax"
 ---
 
 # `@fnet/yaml`

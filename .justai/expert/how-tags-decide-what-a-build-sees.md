@@ -13,6 +13,7 @@ summary: |
   the CLI adds by itself. One project file can therefore describe several variants of a project.
 
 queries:
+  # Questions
   - "How do tags work in a Flownet project file?"
   - "What does t:: do in fnode.yml?"
   - "How do I make part of fnode.yml depend on the platform?"
@@ -22,8 +23,23 @@ queries:
   - "Does a t:: key override a plain key with the same name?"
   - "How do nested tags work, t::prod::t::local::?"
   - "Why are the s:: keys inside my t::dev:: block not processed?"
+
+  # Noun/keyword phrases
+  - "Conditional configuration with --ftag"
+  - "t::"
+  - "--ftag"
+  - "Tags"
+  - "Platform tags"
+  - "t::dev::"
+
+  # Imperative/task forms
+  - "Make part of a project file depend on a tag"
+  - "Describe two variants of one project in one file"
+  - "Pass several tags to a build"
+
+  # Symptoms
   - "A command group behind t::darwin:: is missing from frun --list"
-  - "conditional configuration with --ftag"
+  - "My tagged key replaced the whole features object"
 ---
 
 # How tags decide what a build sees

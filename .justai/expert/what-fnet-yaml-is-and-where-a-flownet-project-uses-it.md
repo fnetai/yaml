@@ -15,15 +15,28 @@ summary: |
   `fnet.yml`.
 
 queries:
+  # Questions
   - "What is @fnet/yaml?"
   - "What does the yaml node do in Flownet?"
   - "Which files of a Flownet project are read through @fnet/yaml?"
   - "Why can I write s:: and g:: in fnode.yml?"
   - "What do s::, t:: and g:: mean in a Flownet project file?"
   - "Which expressions can I use in fnode.yml or fnet.yml?"
-  - "Flownet project file syntax"
   - "Where do the tags of a Flownet build come from?"
   - "I see g::file:// in a new Flownet project, what is it?"
+
+  # Noun/keyword phrases
+  - "Flownet project file syntax"
+  - "@fnet/yaml"
+  - "fnetai/yaml"
+  - "YAML with tags, setters and getters"
+  - "s::, t::, g::, gtext::, gbinary::, merge::, push::"
+  - "Project file language"
+
+  # Imperative/task forms
+  - "Understand what @fnet/yaml is for"
+  - "Learn the expressions of a project file"
+  - "Read YAML with includes, tags and references"
 ---
 
 # What `@fnet/yaml` is and where a Flownet project uses it
