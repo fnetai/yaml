@@ -15,15 +15,30 @@ summary: |
   plain build, the one that is published, does not. The same works for `app`.
 
 queries:
+  # Questions
   - "How do I enable the CLI only in development?"
   - "How do I test a Flownet node without shipping a CLI?"
   - "What does t::dev::cli: true mean?"
   - "What does --ftag dev do?"
   - "How do I get an app entry for a component only while developing?"
   - "How do I try a React component built as a Flownet node?"
+
+  # Noun/keyword phrases
   - "Development build versus published build of a Flownet node"
   - "fnode build --ftag dev"
+  - "t::dev::cli: true"
+  - "--ftag dev"
+  - "Development build"
+  - "Feature toggle"
+
+  # Imperative/task forms
+  - "Enable the CLI only in development"
+  - "Test a node without shipping a CLI"
+  - "Keep the published package a plain library"
+
+  # Symptoms
   - "I want a test harness that is not part of the published package"
+  - "fnode build -ftag dev builds without the tag"
 ---
 
 # Turn a feature on only in development builds

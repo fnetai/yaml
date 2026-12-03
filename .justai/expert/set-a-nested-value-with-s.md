@@ -12,13 +12,24 @@ summary: |
   project file flat and lets a tag change one deep value.
 
 queries:
+  # Questions
   - "What does s:: mean in fnode.yml?"
   - "What does s::runtime.type: node mean?"
   - "How do I set the runtime of a Flownet node?"
   - "How do I set a deep value in a Flownet project file without nesting?"
   - "How do I change one nested feature value for a tag?"
-  - "s:: setter path syntax with array index"
   - "Where does the path of an s:: key start?"
+
+  # Noun/keyword phrases
+  - "s:: setter path syntax with array index"
+  - "s::"
+  - "s::runtime.type"
+  - "Setter"
+  - "Dot path"
+
+  # Imperative/task forms
+  - "Set a nested value without nesting"
+  - "Set the runtime of a node"
 ---
 
 # Set a nested value with `s::`

@@ -16,7 +16,7 @@ summary: |
   library.
 
 queries:
-  - "Show me a real Flownet node project"
+  # Questions
   - "What files does a Flownet node project have?"
   - "How is the @fnet/yaml repo organized?"
   - "How do I structure a Flownet node that is published as a library?"
@@ -24,8 +24,23 @@ queries:
   - "What is cli/index.js in a Flownet node project?"
   - "How do I build and test the yaml repo?"
   - "How is @fnet/yaml published to npm?"
-  - "frun test-setters prints No content provided or file could not be read"
   - "Where does the readme of a published Flownet node come from?"
+
+  # Noun/keyword phrases
+  - "fnetai/yaml"
+  - "Library node"
+  - "cli/index.js"
+  - "Node test runner"
+  - "Case files"
+
+  # Imperative/task forms
+  - "Show me a real Flownet node project"
+  - "Structure a node that is published as a library"
+  - "Test a node with data files"
+  - "Build and test the yaml repo"
+
+  # Symptoms
+  - "frun test-setters prints No content provided or file could not be read"
 ---
 
 # The yaml repo as an example node project

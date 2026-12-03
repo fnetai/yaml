@@ -12,14 +12,29 @@ summary: |
   `{a,b}` list or a pattern such as `lint_*`, and then the result is a list.
 
 queries:
+  # Questions
   - "How do I take one key out of another YAML file?"
   - "What does #/ mean after a file path in g::?"
   - "How do I read the version from fnet/targets.yaml into another file?"
   - "How do I include only one section of a YAML file?"
-  - "g::file:// fragment with * or {a,b}"
   - "How do I pick several keys of a file as a list?"
   - "What does a fragment return when the key is missing?"
+
+  # Noun/keyword phrases
+  - "g::file:// fragment with * or {a,b}"
   - "URL fragment path extraction in @fnet/yaml"
+  - "Fragment"
+  - "#/path"
+  - "#/* and #/{a,b}"
+  - "g::file://./file.yaml#/key"
+
+  # Imperative/task forms
+  - "Take one key out of another file"
+  - "Read the version from fnet/targets.yaml"
+  - "Pick several keys of a file"
+
+  # Symptoms
+  - "My fragment returned null"
 ---
 
 # Take part of a file with a fragment

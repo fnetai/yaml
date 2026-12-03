@@ -14,6 +14,7 @@ summary: |
   processed with the same tags and may include further files.
 
 queries:
+  # Questions
   - "How do I split fnode.yml into several files?"
   - "How do I keep the commands of a Flownet project in a separate file?"
   - "How do I include another YAML file in fnet.yml?"
@@ -23,6 +24,22 @@ queries:
   - "Do tags apply to an included file?"
   - "How do I load a text file into a YAML value?"
   - "What is the difference between g::, gtext:: and gbinary::?"
+
+  # Noun/keyword phrases
+  - "g::file://"
+  - "gtext::"
+  - "gbinary::"
+  - "commands: g::file://./fnet/commands.yml"
+  - "Include"
+
+  # Imperative/task forms
+  - "Split a project file into several files"
+  - "Keep commands in a separate file"
+  - "Load a text file into a YAML value"
+
+  # Symptoms
+  - "File ./fnet/commands.yml does not exist."
+  - "My g::file:// inside a sentence is left as text"
 ---
 
 # Split a project file with `g::file://`

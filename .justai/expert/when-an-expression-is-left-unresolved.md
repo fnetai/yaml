@@ -14,16 +14,35 @@ summary: |
   lists each symptom with its cause and fix.
 
 queries:
+  # Questions
   - "Why is g:: still in my output as text?"
   - "Why did my getter return null?"
-  - "File does not exist error from fnode build"
-  - "No content provided or file could not be read"
   - "Why is a key missing from my processed fnode.yml?"
   - "Why is the literal key s::... in my features?"
   - "Why does my command group not exist when I run frun?"
   - "Does @fnet/yaml throw when a reference is missing?"
   - "How do I find a getter that did not resolve?"
+
+  # Noun/keyword phrases
+  - "Unresolved getter"
+  - "Troubleshooting a project file"
+  - "null from a fragment"
+
+  # Imperative/task forms
+  - "Debug a project file"
+  - "Find a getter that did not resolve"
+  - "Check why a key is missing"
+
+  # Symptoms
+  - "File does not exist error from fnode build"
+  - "No content provided or file could not be read"
   - "Error fetching content from unpkg.com"
+  - "A value still reads g:: in the processed file"
+  - "A value is null where content was expected"
+  - "A key is missing from the processed file"
+  - "A key still reads s:: or t::"
+  - "My whole features section was replaced"
+  - "Command group not found although it is in the project file"
 ---
 
 # When an expression is left unresolved

@@ -13,6 +13,7 @@ summary: |
   `commands` from several files or to add to a section for one tag.
 
 queries:
+  # Questions
   - "How do I merge several YAML files into one section?"
   - "How do I build the commands of a project from two files?"
   - "How does merge:: work in @fnet/yaml?"
@@ -22,6 +23,17 @@ queries:
   - "How do I add a step to a list only for one tag?"
   - "How do I override one key of an included file?"
   - "In which order do merge:: and push:: run?"
+
+  # Noun/keyword phrases
+  - "merge::"
+  - "push::"
+  - "merge::commands"
+  - "merge::/"
+
+  # Imperative/task forms
+  - "Merge two YAML files into one section"
+  - "Append items to a list from another file"
+  - "Override one key of an included file"
 ---
 
 # Combine files and lists with `merge::` and `push::`
