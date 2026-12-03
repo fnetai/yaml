@@ -54,7 +54,7 @@ of it in a few files.
 | Path | Role |
 | --- | --- |
 | `src/index.js` | the node: one default export, `async ({ content, file, tags, cwd }) => ({ raw, content, parsed })` |
-| `fnode.yaml` | the project file: name, features, commands. The CLI prefers the name `fnode.yml` and renames the file the first time a command runs here. |
+| `fnode.yml` | the project file: name, features, commands |
 | `fnet/input.yaml` | the input schema of the function |
 | `fnet/how-to.md` | the developer guide |
 | `readme.md` | the introduction |
