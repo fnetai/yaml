@@ -5,6 +5,7 @@ ai::name: "@fnet/yaml"
 s::repo.url: https://github.com/fnetai/yaml.git
 
 features:
+  s::runtime.type: bun
   app: false
   cli: false
   t::dev::cli: true
