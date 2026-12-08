@@ -14,7 +14,7 @@ summary: |
 queries:
   # Questions
   - "What does s:: mean in fnode.yml?"
-  - "What does s::runtime.type: node mean?"
+  - "What does s::runtime.type: bun mean?"
   - "How do I set the runtime of a Flownet node?"
   - "How do I set a deep value in a Flownet project file without nesting?"
   - "How do I change one nested feature value for a tag?"

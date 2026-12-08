@@ -63,7 +63,7 @@ options. Any YAML file works, not only project files.
 # fnode.yml
 name: greet
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
   cli: false
   t::dev::cli: true
 commands: g::file://./fnet/commands.yml

@@ -54,7 +54,7 @@ and off by tag, and pull content from other files.
 # fnode.yml, written by `fnode create --name greet`
 name: greet
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
 ```
 
 ```yaml
@@ -62,7 +62,7 @@ features:
 name: flow1
 flows: g::file://./fnet/flows.yaml
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
 ```
 
 ## The files the CLI reads through it
