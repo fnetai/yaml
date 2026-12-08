@@ -53,7 +53,7 @@ still want a way to run it. Tags give you both from one project file.
 name: greet
 
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
   app: false
   cli: false
   t::dev::cli: true

@@ -56,7 +56,7 @@ input: g::file://./fnet/input.yaml
 commands: g::file://./fnet/commands.yml
 
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
 ```
 
 ```yaml
